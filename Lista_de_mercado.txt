@@ -1,2 +1,6 @@
 1 Kilo de tomates
 2 kilos de papa
+cebolla 
+zanahoria
+jugos
+tamal
